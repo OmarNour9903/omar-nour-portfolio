@@ -2154,3 +2154,34 @@ html[lang="ar"] .floating-whatsapp-btn {
     scroll-behavior: auto !important;
   }
 }
+
+
+/* --------------------------------------------------------------------------
+   Linked project cards: the whole card opens the live project
+   -------------------------------------------------------------------------- */
+.project-card-linked {
+  position: relative;
+  cursor: pointer;
+}
+
+.project-card-linked .project-main-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: inherit;
+}
+
+.project-card-linked .project-main-link:focus-visible {
+  outline: none;
+}
+
+.project-card-linked:has(.project-main-link:focus-visible) {
+  outline: 2px solid var(--text-accent);
+  outline-offset: 4px;
+}
+
+.spotix-social-links {
+  margin-top: 1.25rem;
+  justify-content: flex-start;
+}

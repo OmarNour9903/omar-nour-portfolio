@@ -144,6 +144,15 @@ const translations = {
     proj3Learned: "Demonstrated how software can solve complex operational problems. I learned how to translate organizational attendance rules into clean automated logic that reduces manual management overhead.",
 
     btnViewProject: "View Project",
+    btnVisitSite: "Visit Live Website",
+    btnTryCalculator: "Try the Calculator",
+    projAlkCategory: "Client Web Project — Export Company",
+    projAlkTitle: "Alkhair United for Trade & Industry Website",
+    projAlkDesc: "A bilingual website for an Egyptian export company that presents its products, export services and contact channels to buyers abroad.",
+    projAlkDidLabel: "What I Did:",
+    projAlkDid: "Built the static website: site structure, Arabic and English content layout, the products section and the responsive design.",
+    spotixFacebook: "Spotix on Facebook",
+    spotixInstagram: "Spotix on Instagram",
     btnOpenSystem: "Open System",
     btnGitHubMore: "View More Projects on GitHub",
 
@@ -206,7 +215,7 @@ const translations = {
 
     // 2. Porto Group
     exp2Role: "Manager",
-    exp2Company: "Porto Group — Qena",
+    exp2Company: "Porto Group (Nile Petroleum) — Luxor",
     exp2Date: "January 2026 – May 2026",
     exp2Did: "Managing site workers, monthly financial closing, tax account closing, worker recruitment, and general administrative operations.",
     exp2Learned: "Taught me how to handle site-level workforce management, monthly financial closings, and resolve operational problems under pressure.",
@@ -267,12 +276,6 @@ const translations = {
     exp10Did: "Managed administrative and practical day-to-day operations for a family business, including staff, inventory, supplier relations, and cash transactions.",
     exp10Learned: "Taught me hands-on business management, staff supervision, inventory control, and customer service execution.",
 
-    // 11. Cosmetics Business
-    exp11Role: "Business Manager",
-    exp11Company: "Cosmetics & Perfume Business",
-    exp11Date: "2021 – 2022",
-    exp11Did: "Managed day-to-day operations, product procurement, sales, and customer service for a cosmetics and perfume business.",
-    exp11Learned: "Taught me basic commercial operations, purchasing, sales management, and customer handling.",
 
     // 12. Front-End Training
     exp12Role: "Front-End Intern / Trainee",
@@ -466,6 +469,15 @@ const translations = {
     proj3Learned: "توضيح كيف يمكن للتكنولوجيا حل المشكلات التشغيلية المعقدة. تعلمت تحويل قواعد الحضور التنظيمية إلى منطق برمجي مؤتمت يقلل من العبء الإداري اليدوي.",
 
     btnViewProject: "عرض المشروع",
+    btnVisitSite: "افتح الموقع",
+    btnTryCalculator: "جرّب الحاسبة",
+    projAlkCategory: "مشروع عميل — شركة تصدير",
+    projAlkTitle: "موقع الخير المتحدة للتجارة والصناعة",
+    projAlkDesc: "موقع عربي وإنجليزي لشركة تصدير مصرية، بيعرض منتجاتها وخدمات التصدير وطرق التواصل للمشترين برّه مصر.",
+    projAlkDidLabel: "اللي عملته:",
+    projAlkDid: "بنيت الموقع كامل: هيكل الصفحات، المحتوى بالعربي والإنجليزي، قسم المنتجات، والتصميم المتجاوب مع الموبايل.",
+    spotixFacebook: "Spotix على فيسبوك",
+    spotixInstagram: "Spotix على إنستجرام",
     btnOpenSystem: "فتح النظام",
     btnGitHubMore: "عرض المزيد من المشاريع على GitHub",
 
@@ -528,7 +540,7 @@ const translations = {
 
     // 2. Porto Group
     exp2Role: "مدير موقع",
-    exp2Company: "Porto Group — قنا",
+    exp2Company: "Porto Group (النيل للبترول) — الأقصر",
     exp2Date: "يناير 2026 – مايو 2026",
     exp2Did: "إدارة العمالة بالموقع، الإغلاق المالي الشهري، إغلاق الحسابات الضريبية، وتوفير الكوادر المناسبة.",
     exp2Learned: "علمتني كيفية إدارة العمالة الميدانية، إجراء الإغلاقات المالية الشهرية، وحل المشكلات التشغيلية تحت الضغط.",
@@ -589,12 +601,6 @@ const translations = {
     exp10Did: "إدارة العمليات اليومية لنشاط تجاري عائلي، بما يشمل الموظفين، المخزون، الموردين، والحسابات.",
     exp10Learned: "علمتني الإدارة المباشرة للأعمال، الإشراف على العمالة، ضبط المخزون، وخدمة العملاء.",
 
-    // 11. Cosmetics Business
-    exp11Role: "مدير نشاط تجاري",
-    exp11Company: "مشروع مستحضرات التجميل والعطور",
-    exp11Date: "2021 – 2022",
-    exp11Did: "إدارة عمليات مشروع مستحضرات التجميل والعطور، المشتريات، والمبيعات.",
-    exp11Learned: "علمتني أساسيات العمليات التجارية، المشتريات، المبيعات، وإدارة العملاء.",
 
     // 12. Front-End Training
     exp12Role: "متدرب تطوير واجهات المستخدم",
