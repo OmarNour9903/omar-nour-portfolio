@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://omarnour9903.github.io/omar-nour-portfolio/sitemap.xml
