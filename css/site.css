@@ -96,6 +96,10 @@
 .card:has(.go:focus-visible){outline:2px solid var(--gold);outline-offset:3px}
 .go:focus-visible{outline:none}
 .more{margin-top:24px}
+.built{font-size:13px;color:var(--muted);margin:10px 0 0}
+.built span{color:var(--gold-ink);font-weight:700;margin-inline-end:4px}
+.group-title{font-size:clamp(22px,5vw,28px);margin:0 0 18px}
+.work+.group-title{margin-top:48px}
 
 /* ---------- Timeline (experience) ---------- */
 .ledger{position:relative;padding-inline-start:26px;margin:0;list-style:none}
